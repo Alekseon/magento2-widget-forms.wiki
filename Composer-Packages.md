@@ -1,3 +1,13 @@
+## Packages Relations
+
+```mermaid
+graph TD;
+    AlekseonEav-->CustomFormsBuilder;
+    CustomFormsBuilder-->WidgetForms;
+    CustomFormsEmailNotification-->CustomFormsBuilder;
+    WidgetFormsReCaptcha-->WidgetForms;
+```
+
 ## AlekseonEav
 
 [AlekseonEav](https://github.com/Alekseon/AlekseonEav)
