@@ -1,4 +1,15 @@
-![Alekseon Logo](https://camo.githubusercontent.com/3d40398033440a09f2f35d66056e2870c2da15ee74cc689c632aa4be58ff4cdb/68747470733a2f2f692e696d6775722e636f6d2f62326f636c48412e706e67)
+<h1 align="center">  
+<br/>
+  <img src="https://i.imgur.com/b2oclHA.png" alt="Magento 2 Widget Form" width="400">  
+  <br>  
+  Widget Forms
+  <br>  
+  <a href="https://packagist.org/packages/alekseon/widget-forms/stats">
+    <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
+         alt="Total Downloads">
+  </a>
+</h1>  
+
 
 ## Widget Forms
 
