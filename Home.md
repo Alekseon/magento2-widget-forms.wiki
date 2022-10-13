@@ -2,7 +2,7 @@
 <br/>
   <img src="https://i.imgur.com/b2oclHA.png" alt="Magento 2 Widget Form" width="400">  
   <br>  
-  Alekseon_WidgetForms
+  Widget Forms
   <br>  
   <a href="https://packagist.org/packages/alekseon/widget-forms/stats">
     <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
