@@ -4,3 +4,5 @@
 
 * [Composer Packages](https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages)
 * [Installation & Updates](https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates)
+* [Form Input Types](https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types)
+* [reCAPTCHA Validation](https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation)
