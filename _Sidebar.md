@@ -5,9 +5,6 @@
   Widget Forms
 </h1>  
 
-
-## Widget Forms
-
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages">Composer Packages</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates">Installation & Updates</a><br/>
