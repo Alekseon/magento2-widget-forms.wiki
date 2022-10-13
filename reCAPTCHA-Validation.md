@@ -13,7 +13,7 @@ WidgetForms supports all native magento captcha types:
 
 ## Enable recaptcha
 
-1. Configure reCAPTCHA service in magento configuration:
+1. Configure reCAPTCHA service in magento configuration under:
 Stores -> Configuration -> Security -> Google reCAPTCHA Storefront
 
 2. Select Recaptcha type on Form edit page in field "ReCaptcha Type" in "Widget Settings" tab.
