@@ -9,7 +9,7 @@ bin/magento setup:upgrade
 
 ## UPDATES
 
-Packages can be update separatelly by fallowing order:
+Packages can be update separatelly by following order:
 
 ```  
 composer update alekseon/alekseon-eav
