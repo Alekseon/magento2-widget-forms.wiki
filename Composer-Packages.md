@@ -27,4 +27,5 @@ graph TD;
 ## Widget Forms ReCaptcha
 
 [magento2-widget-forms-re-captcha](https://github.com/Alekseon/magento2-widget-forms-re-captcha)
+
 [Read More](https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation)
