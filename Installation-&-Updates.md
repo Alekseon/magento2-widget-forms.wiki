@@ -7,7 +7,7 @@ composer require alekseon/widget-forms
 bin/magento setup:upgrade  
 ```  
 
-## UPDATES
+## Updates
 
 Packages can be update separatelly by following order:
 
