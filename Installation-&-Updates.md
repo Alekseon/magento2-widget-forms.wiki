@@ -6,3 +6,13 @@ In your Magento2 root directory, you may install this package via composer:
 composer require alekseon/widget-forms 
 bin/magento setup:upgrade  
 ```  
+
+## UPDATES
+
+Packages can be update separatelly by fallowing order:
+
+composer update alekseon/alekseon-eav
+composer update alekseon/custom-forms-builder
+composer update alekseon/widget-forms
+composer update alekseon/custom-forms-email-notification
+composer update alekseon/widget-forms-re-captcha
