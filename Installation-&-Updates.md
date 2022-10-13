@@ -11,8 +11,10 @@ bin/magento setup:upgrade
 
 Packages can be update separatelly by fallowing order:
 
+```  
 composer update alekseon/alekseon-eav
 composer update alekseon/custom-forms-builder
 composer update alekseon/widget-forms
 composer update alekseon/custom-forms-email-notification
 composer update alekseon/widget-forms-re-captcha
+```  
