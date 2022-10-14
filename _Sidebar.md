@@ -11,6 +11,7 @@
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Creating-new-Form">Creating new Form</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">Form Input Types</a><br/>
+     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Option-Source">Field Option Source</a><br>
 </p>
 <h3 align="center">Other Topics</h3>
 <p align="center">
