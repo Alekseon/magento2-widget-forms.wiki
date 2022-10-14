@@ -12,7 +12,7 @@ By default You can choose between:
 
 <h3>Default Attribute Options</h3>
 
-If "Default Attribute Options" is selected You can go to field "Advanced Settings" to define Your own options.
+If "Default Attribute Options" is selected You can go open "Advanced Settings" to define Your own options.
 
 <table><tr><td>
 <img src="https://i.imgur.com/hGW33Zl.png"/>
