@@ -16,7 +16,7 @@
 <img src="https://i.imgur.com/S95iYdc.png"/>
 <ul>
 <li><b>Field Label</b> - Label visible on frontend and adminhtml</li>
-<li><b>Frontend Input</b> - Input Type, it cannot be changed after form is saved <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">Read More about form inputs</a></li>
+<li><b>Frontend Input</b> - Input Type, it cannot be changed after form is saved <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">Read More</a></li>
 <li><b>Is Required</b> - if Yes then input value is required</li>
 <li><b>Sort Order</b> - fields are sorted ascending by Sort Order value</li>
 </ul>
