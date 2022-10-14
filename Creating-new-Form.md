@@ -1,10 +1,10 @@
-<h3>Go to Content -> Manage Custom Forms</h3>
+<h2>Go to Content -> Manage Custom Forms</h2>
 <img src="https://i.imgur.com/w3GybB0.png"/>
 
-<h3>Create new form by "Add New Form"</h3>
+<h2>Create new form by "Add New Form"</h2>
 <img src="https://i.imgur.com/kDlELUJ.png"/>
 
-<h3>General Tab</h3>
+<h2>General Tab</h2>
 <img src="https://i.imgur.com/RdO2DQ4.png"/>
 <ul>
 <li><b>Title</b> - form title</li>
@@ -12,7 +12,7 @@
 <li><b>Can use as frontend widget</b> - if yes then form can be used as Widget</li>
 </ul>
 
-<h3>Form Fields Tab</h3>
+<h2>Form Fields Tab</h2>
 <img src="https://i.imgur.com/S95iYdc.png"/>
 <ul>
 <li><b>Field Label</b> - Label visible on frontend and adminhtml</li>
