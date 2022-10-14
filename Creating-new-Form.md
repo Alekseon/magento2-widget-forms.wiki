@@ -1,7 +1,11 @@
-<h2>Go to Content -> Manage Custom Forms</h2>
+<h2>Admin Menu</h2>
+Go to Content -> Manage Custom Forms
+<br/>
 <img src="https://i.imgur.com/w3GybB0.png"/>
 
-<h2>Create new form by "Add New Form"</h2>
+<h2> Manage Custom Forms View</h2>
+Create new form by "Add New Form"
+<br/>
 <img src="https://i.imgur.com/kDlELUJ.png"/>
 
 <h2>General Tab</h2>
