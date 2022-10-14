@@ -32,3 +32,6 @@ Create new form by "Add New Form"
 <li><b>Is Required</b> - if Yes then input value is required</li>
 <li><b>Sort Order</b> - fields are sorted ascending by Sort Order value</li>
 </ul>
+
+<h2>Confirmation email Tab</h2>
+Configuration for email notifications.
