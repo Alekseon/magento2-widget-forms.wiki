@@ -17,3 +17,7 @@
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">reCAPTCHA Validation</a><br/>
 </p>
+<h3 align="center">For Developers</h3>
+<p align="center">
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Option-Source">Custom Options Source</a><br/>
+</p>
