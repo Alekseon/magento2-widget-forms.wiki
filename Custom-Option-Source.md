@@ -1,4 +1,6 @@
-Its easy to add custom option code by di.xml file in Your module:
+Its easy to add custom options source by di.xml file in Your module:
+
+## Code
 
 adminhtml/di.xml:
 
@@ -16,11 +18,12 @@ adminhtml/di.xml:
         </arguments>
     </type>
 </config>
-<p>
+
 Company\Module\Model\Attribute\Source\CustomOptions:
 
+<pre>
 class CustomOptions extends \Alekseon\AlekseonEav\Model\Attribute\Source\AbstractSource
-
+{
     public function getOptions()
     {
         return [
@@ -28,3 +31,15 @@ class CustomOptions extends \Alekseon\AlekseonEav\Model\Attribute\Source\Abstrac
             'option2' => 'My option B',
         ];
     }
+}
+</pre>
+
+## Result
+
+<table><tr><td>
+<img src="https://i.imgur.com/kgXVDrF.png"/>
+</td></tr></table>
+
+<table><tr><td>
+<img src="https://i.imgur.com/wshy1xc.png"/>
+</td></tr></table>
