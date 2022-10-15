@@ -1,6 +1,6 @@
-Its easy to add custom options source by di.xml file in Your module:
+Its easy to add custom options source by di.xml file in Your module.
 
-## Code
+## Code Example
 
 adminhtml/di.xml:
 
