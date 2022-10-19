@@ -41,7 +41,7 @@ Add widgets with Custom forms to forontend views.
 
 [magento2-widget-forms-re-captcha](https://github.com/Alekseon/magento2-widget-forms-re-captcha)
 <p>
-Add Google reCAPTCHA service to protect your forms from fraud.
+Add Google reCAPTCHA service to protect your widget forms from fraud.
 <br>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
 </p>
