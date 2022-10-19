@@ -12,7 +12,7 @@ graph TD;
 
 [AlekseonEav](https://github.com/Alekseon/AlekseonEav)
 <p>
-Entities and attributes data structure.
+This is the core  module of the extension. It creates entities and attributes data structure and allows us to manage scopable attributes.
 </p>
 
 ## Custom Forms Builder
