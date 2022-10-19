@@ -19,7 +19,7 @@ This is the core  module of the extension. It creates entities and attributes da
 
 [magento2-custom-forms-builder](https://github.com/Alekseon/magento2-custom-forms-builder)
 <p>
-Create custom forms in Admin panel.
+This extension let you create custom forms in Admin panel.
 </p>
 
 ## Widget Forms
