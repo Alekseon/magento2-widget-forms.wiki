@@ -29,6 +29,11 @@ We need at least 3 fields:
 To place form on product page, You can use native Mangeto widgets mechanism.
 Go to Content -> Widgets and <strong>Add Widget</strong>
 
+<ul>
+<li>As type select <strong>[Alekseon] Widget Form</strong></li>
+<li>Select Your theme</li>
+</ul>
+
 <table><tr><td>
 <img src="https://i.imgur.com/Utk9RRm.png"/>
 </td></tr></table>
