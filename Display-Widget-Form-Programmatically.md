@@ -35,13 +35,13 @@ Optionally You can use below params:
 ## In PHP Code
 
 ````
-$this->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
+echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
      ->setFormId(1)
      ->toHtml();
 ````
 or
 ````
-$this->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
+echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
       ->setFormIdentifier('my_form_code')
       ->toHtml();
 ````
