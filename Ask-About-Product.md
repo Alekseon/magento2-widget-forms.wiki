@@ -23,3 +23,12 @@ We need at least 3 fields:
 <table><tr><td>
 <img src="https://i.imgur.com/2JTShc6.png"/>
 </td></tr></table>
+
+## Place form on Product Page
+
+To place form on product page, You can use native Mangeto widgets mechanism.
+Go to Content -> Widgets and <strong>Add Widget</strong>
+
+<table><tr><td>
+<img src="https://i.imgur.com/Utk9RRm.png"/>
+</td></tr></table>
