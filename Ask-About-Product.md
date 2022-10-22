@@ -1,6 +1,6 @@
-## Create Ask About Product Form
+## 1. Create Ask About Product Form
 
-To create form go to Content -> Mnaage Custom Forms, and add <strong>New Form</strong>.
+To create form go to Content -> Elements -> Manage Custom Forms, and add <strong>New Form</strong>.
 
 In <strong>General</strong> tab set form properties:
 <ul>
@@ -21,19 +21,48 @@ We need at least 3 fields:
 </ul>
 
 <table><tr><td>
-<img src="https://i.imgur.com/2JTShc6.png"/>
+<img src="https://i.imgur.com/NWi1syR.png"/>
 </td></tr></table>
 
-## Place form on Product Page
+## 2. Place form on Product Page
 
 To place form on product page, You can use native Mangeto widgets mechanism.
-Go to Content -> Widgets and <strong>Add Widget</strong>
+Go to Content -> Elements -> Widgets and <strong>Add Widget</strong>
 
 <ul>
 <li>As type select <strong>[Alekseon] Widget Form</strong></li>
 <li>Select Your theme</li>
+<li>Continue</li>
 </ul>
 
 <table><tr><td>
 <img src="https://i.imgur.com/Utk9RRm.png"/>
+</td></tr></table>
+
+Setup storefront properties, add Layout Update to All Product Types.
+Select container which You want, for example "Product View Extra Hint" can be good for display form.
+
+<table><tr><td>
+<img src="https://i.imgur.com/eElTKL1.png"/>
+</td></tr></table>
+
+Widget Options tab
+<ul>
+<li>Select <strong>Ask about product</strong> form</li>
+<li><strong>Hide form title</strong> set to No</li>
+<li><strong>Hide form description</strong> set to No</li>
+</ul>
+
+<table><tr><td>
+<img src="https://i.imgur.com/HTstgKY.png"/>
+</td></tr></table>
+
+Save widget.
+
+Now "Ask about product" form is visible on product page.
+<br>
+(You may need to refresh the cache)
+
+<table><tr><td>
+<img src="https://i.imgur.com/XkyQX4M.png"/>
 </td></tr></table>
