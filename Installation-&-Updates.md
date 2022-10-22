@@ -17,4 +17,5 @@ composer update alekseon/custom-forms-builder
 composer update alekseon/widget-forms
 composer update alekseon/custom-forms-email-notification
 composer update alekseon/widget-forms-re-captcha
+composer update alekseon/custom-forms-frontend
 ```  
