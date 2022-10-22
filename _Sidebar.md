@@ -7,6 +7,10 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages">Composer Packages</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates">Installation & Updates</a><br/>
 </p>
+<h3 align="center">Examples of usage</h3>
+<p align="center">
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Ask-About-Product">Ask About Product</a><br/>
+</p>
 <h3 align="center">Basic Knowledge</h3>
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Creating-new-Form">Creating new Form</a><br/>
