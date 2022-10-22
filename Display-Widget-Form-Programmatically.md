@@ -10,6 +10,8 @@ You can display form by <strong>Form Id</strong> or by <strong>Form Identifier</
 <img src="https://i.imgur.com/KWiFnDB.png"/>
 </td></tr></table>
 
+Note: widget form will be visible on frontend ony if "Can use as frontend widget" is "Yes".
+
 ## In layout xml file
 
 Example:
