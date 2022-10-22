@@ -5,6 +5,7 @@ graph TD;
     AlekseonEav-->CustomFormsBuilder;
     CustomFormsBuilder-->WidgetForms;
     CustomFormsEmailNotification-->CustomFormsBuilder;
+    CustomFormsFrontend-->CustomFormsBuilder;
     WidgetFormsReCaptcha-->WidgetForms;
 ```
 
@@ -44,4 +45,11 @@ Add widgets with Custom forms to forontend views.
 Add Google reCAPTCHA service to protect your widget forms from fraud.
 <br>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
+</p>
+
+
+## Custom Forms Frontend
+[magento2-custom-forms-frontend](https://github.com/Alekseon/magento2-custom-forms-frontend)
+<p>
+For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
 </p>
