@@ -19,3 +19,8 @@ composer update alekseon/custom-forms-email-notification
 composer update alekseon/widget-forms-re-captcha
 composer update alekseon/custom-forms-frontend
 ```  
+
+or update all by one line command:
+```
+composer update alekseon/alekseon-eav alekseon/custom-forms-builder alekseon/widget-forms alekseon/custom-forms-email-notification alekseon/widget-forms-re-captcha alekseon/custom-forms-frontend
+```
