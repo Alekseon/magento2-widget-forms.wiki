@@ -25,4 +25,5 @@
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form Programmatically</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Paramse">Input Params</a><br/>
 </p>
