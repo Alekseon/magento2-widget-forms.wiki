@@ -36,12 +36,12 @@ Optionally You can use below params:
 
 ````
 echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
-     ->setFormId(1)
-     ->toHtml();
+           ->setFormId(1)
+           ->toHtml();
 ````
 or
 ````
 echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
-      ->setFormIdentifier('my_form_code')
-      ->toHtml();
+           ->setFormIdentifier('my_form_code')
+           ->toHtml();
 ````
