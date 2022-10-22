@@ -1,8 +1,6 @@
 ## Text Field
 
 ## Text Area
-Additional Params
-* Max Length
 
 ## Yes/No
 Frontend Input Types
