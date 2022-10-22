@@ -1,0 +1,25 @@
+## Create Ask About Product Form
+
+To create form go to Content -> Mnaage Custom Forms, and add <strong>New Form</strong>.
+
+In <strong>General</strong> tab set form properties:
+<ul>
+<li><strong>Title</strong> - lets name it "Ask About Product"</li>
+<li><strong>Can use as frontend widget</strong> - set to <strong>yes</strong>, we want to use this form on frontend.</li>
+</ul>
+
+<table><tr><td>
+<img src="https://i.imgur.com/47SRxe5.png"/>
+</td></tr></table>
+
+Add fields in <strong>Form Fields</strong> tab.
+We need at least 3 fields:
+<ul>
+<li><strong>Product SKU</strong> - set is as <strong>Text Field</strong> type and required.</li>
+<li><strong>Email</strong> - set is as <strong>Text Field</strong> type and required.</li>
+<li><strong>Message</strong> - set is as <strong>Text Area</strong> type and required.</li>
+</ul>
+
+<table><tr><td>
+<img src="https://i.imgur.com/2JTShc6.png"/>
+</td></tr></table>
