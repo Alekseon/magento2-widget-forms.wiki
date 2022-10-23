@@ -5,10 +5,11 @@ Goals:
 <li>Connect currently viewed product with question</li>
 </ul>
 
-
 <table><tr><td>
 <img src="https://i.imgur.com/wNUGa7k.png"/>
 </td></tr></table>
+
+YouTube video presentation: <a href="https://www.youtube.com/watch?v=0JoRBGZZMK4">https://www.youtube.com/watch?v=0JoRBGZZMK4</a>
 
 ## 1. Create Ask About Product Form
 
