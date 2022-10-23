@@ -105,6 +105,7 @@ We want do display this field only for guests. For logged in customer we want us
 <ul>
 <li>Set <strong>Input Block Type</strong> as <strong>Hidden If Has Default Value</strong></li>
 <li>Open field Advanced Settings</li>
+<li>Set <strong>Input Validator</strong> to <strong>Email Address</strong></li>
 <li>Set <strong>Default Value</strong> to <strong>Customer Email</strong></li>
 </ul>
 
