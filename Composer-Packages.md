@@ -15,6 +15,10 @@ graph TD;
     <img src="https://poser.pugx.org/alekseon/alekseon-eav/v/stable"
          alt="Latest Stable Version">
   </a>
+  <a href="https://packagist.org/packages/alekseon/alekseon-eav/stats">
+    <img src="https://poser.pugx.org/alekseon/alekseon-eav/downloads"
+         alt="Total Downloads">
+  </a>
   <br>
   <a href="https://github.com/Alekseon/AlekseonEav">https://github.com/Alekseon/AlekseonEav</a>
 </p>
@@ -27,6 +31,10 @@ This is the core  module of the extension. It creates entities and attributes da
   <a href="https://packagist.org/packages/alekseon/custom-forms-builder">
     <img src="https://poser.pugx.org/alekseon/custom-forms-builder/v/stable"
          alt="Latest Stable Version">
+  </a>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-builder/stats">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-builder/downloads"
+         alt="Total Downloads">
   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
@@ -41,6 +49,10 @@ This extension let you create custom forms in Admin panel.
     <img src="https://poser.pugx.org/alekseon/widget-forms/v/stable"
          alt="Latest Stable Version">
   </a>
+  <a href="https://packagist.org/packages/alekseon/widget-forms/stats">
+    <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
+         alt="Total Downloads">
+  </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
 </p>
@@ -53,6 +65,10 @@ Add widgets with Custom forms to forontend views.
   <a href="https://packagist.org/packages/alekseon/custom-forms-email-notification">
     <img src="https://poser.pugx.org/alekseon/custom-forms-email-notification/v/stable"
          alt="Latest Stable Version">
+  </a>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-email-notification/stats">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-email-notification/downloads"
+         alt="Total Downloads">
   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification">https://github.com/Alekseon/magento2-custom-forms-email-notification</a>
@@ -68,6 +84,10 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/v/stable"
          alt="Latest Stable Version">
   </a>
+  <a href="https://packagist.org/packages/alekseon/widget-forms-re-captcha/stats">
+    <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/downloads"
+         alt="Total Downloads">
+  </a>
   <br>
   <a href="(https://github.com/Alekseon/magento2-widget-forms-re-captcha">(https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
@@ -77,12 +97,15 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
 </p>
 
-
 ## Custom Forms Frontend
 <p>
   <a href="https://packagist.org/packages/alekseon/custom-forms-frontend">
     <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/v/stable"
          alt="Latest Stable Version">
+  </a>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend/stats">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
+         alt="Total Downloads">
   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
