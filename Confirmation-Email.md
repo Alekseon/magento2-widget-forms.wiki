@@ -2,7 +2,7 @@ For each form You can set confirmation email send to customer after submition in
 <strong>Confirmation email</strong> tab on form edit page. 
 <br>This configuration is available only if <strong>Can use as frontend widget</strong> is set to <strong>yes</strong>.
 <ul>
-<li><strong>Send confirmation Email to customer</strong> -  email will be send only if this is <strong></strong></li>
+<li><strong>Send confirmation Email to customer</strong> -  email will be send only if this is <strong>yes</strong></li>
 <li><strong>Email field</strong> - select field contaning customer email, all form <strong>Text Fields</strong> are on this list.</li>
 <li><strong>Sender</strong></li>
 <li><strong>Template</strong> - email template,you can find below more informations about creating custom templates.</li>
