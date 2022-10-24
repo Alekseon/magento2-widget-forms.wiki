@@ -10,37 +10,67 @@ graph TD;
 ```
 
 ## AlekseonEav
-
-[AlekseonEav](https://github.com/Alekseon/AlekseonEav)
+<p>
+  <a href="https://packagist.org/packages/alekseon/alekseon-eav">
+    <img src="https://poser.pugx.org/alekseon/alekseon-eav/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/AlekseonEav">https://github.com/Alekseon/AlekseonEav</a>
+</p>
 <p>
 This is the core  module of the extension. It creates entities and attributes data structure and allows us to manage scopable attributes.
 </p>
 
 ## Custom Forms Builder
-
-[magento2-custom-forms-builder](https://github.com/Alekseon/magento2-custom-forms-builder)
+<p>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-builder">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-builder/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
+</p>
 <p>
 This extension let you create custom forms in Admin panel.
 </p>
 
 ## Widget Forms
-
-[magento2-widget-forms](https://github.com/Alekseon/magento2-widget-forms)
+<p>
+  <a href="https://packagist.org/packages/alekseon/widget-forms">
+    <img src="https://poser.pugx.org/alekseon/widget-forms/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
+</p>
 <p>
 Add widgets with Custom forms to forontend views.
 </p>
 
 ## Custom Forms Email Notification
-
-[magento2-custom-forms-email-notification](https://github.com/Alekseon/magento2-custom-forms-email-notification)
+<p>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-email-notification">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-email-notification/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification">https://github.com/Alekseon/magento2-custom-forms-email-notification</a>
+</p>
 <ul>
 <li>Send Email notification email to administrator about new records.</li>
 <li>Send Email confirmation email to customer.</li>
 </ul>
 
 ## Widget Forms ReCaptcha
-
-[magento2-widget-forms-re-captcha](https://github.com/Alekseon/magento2-widget-forms-re-captcha)
+<p>
+  <a href="https://packagist.org/packages/alekseon/widget-forms-re-captcha">
+    <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="(https://github.com/Alekseon/magento2-widget-forms-re-captcha">(https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
+</p>
 <p>
 Add Google reCAPTCHA service to protect your widget forms from fraud.
 <br>
@@ -49,7 +79,14 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
 
 
 ## Custom Forms Frontend
-[magento2-custom-forms-frontend](https://github.com/Alekseon/magento2-custom-forms-frontend)
+<p>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
+</p>
 <p>
 For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
 </p>
