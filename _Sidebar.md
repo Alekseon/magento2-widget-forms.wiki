@@ -20,7 +20,7 @@
 <h3 align="center">Other Topics</h3>
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">reCAPTCHA Validation</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email</a>Confirmation Email<br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email>Confirmation Email</a><br/>
 </p>
 <h3 align="center">For Developers</h3>
 <p align="center">
