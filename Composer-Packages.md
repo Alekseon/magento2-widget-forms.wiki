@@ -4,10 +4,12 @@
 graph TD;
     AlekseonEav:::baseModule-->CustomFormsBuilder:::baseModule;
     CustomFormsBuilder-->WidgetForms:::baseModule;
-    CustomFormsEmailNotification-->CustomFormsBuilder;
-    CustomFormsFrontend-->CustomFormsBuilder;
-    WidgetFormsReCaptcha-->WidgetForms;
+    CustomFormsEmailNotification:::addonModule-->CustomFormsBuilder;
+    CustomFormsFrontend:::addonModule-->CustomFormsBuilder;
+    WidgetFormsReCaptcha:::addonModule-->WidgetForms;
+    HyväCompatModule-->WidgetForms;
     classDef baseModule fill:#9f6;
+    classDef addonModule fill:#69f;
 ```
 
 ## AlekseonEav
@@ -113,4 +115,12 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
 </p>
 <p>
 For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
+</p>
+
+## Hyvä Compat Module
+<p>
+  <a href="https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-alekseon-widget-forms">https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-alekseon-widget-forms</a>
+</p>
+<p>
+Optional extention for Hyvä Compatibility
 </p>
