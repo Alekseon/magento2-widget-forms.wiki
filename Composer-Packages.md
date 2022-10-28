@@ -2,11 +2,12 @@
 
 ```mermaid
 graph TD;
-    AlekseonEav-->CustomFormsBuilder;
-    CustomFormsBuilder-->WidgetForms;
+    AlekseonEav:::baseModule-->CustomFormsBuilder:::baseModule;
+    CustomFormsBuilder-->WidgetForms:::baseModule;
     CustomFormsEmailNotification-->CustomFormsBuilder;
     CustomFormsFrontend-->CustomFormsBuilder;
     WidgetFormsReCaptcha-->WidgetForms;
+    classDef baseModule fill:#9f6;
 ```
 
 ## AlekseonEav
