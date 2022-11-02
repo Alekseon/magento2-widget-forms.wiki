@@ -7,7 +7,7 @@ You can be notify by email about new entities in any of forms.
 <ul>
 <li>Email Sender</li>
 <li>Email Template</li>
-<li><strong>Send Email To</strong> - list of receiver email address comma separated.</li>
+<li><strong>Send Email To</strong> - list of receiver email addresses comma separated.</li>
 </ul>
 
 <table><tr><td>
