@@ -1,5 +1,7 @@
 You can be notify by email about new entities in any of forms.
 
+Notification Email functionality is added by package: [magento2-custom-forms-email-notification](https://github.com/Alekseon/magento2-custom-forms-email-notification)
+
 ## Configuration
 
 <strong>Stores</strong> -> <strong>Configuration</strong> -> ALEKSEON EXTENSIONS -> <strong>Custom Forms</strong>
