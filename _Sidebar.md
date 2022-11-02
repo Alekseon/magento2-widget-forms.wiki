@@ -17,6 +17,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">Form Input Types</a><br>
      <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Option-Source">Field Option Source</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">reCAPTCHA Validation</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/New-Entity-Notification-Email">New Entity Notification Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Confirmation Email</a><br>
 </p>
 <h3 align="center">For Developers</h3>
