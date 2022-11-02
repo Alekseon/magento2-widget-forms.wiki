@@ -1,0 +1,23 @@
+You can be notify by email about new entities in any of forms.
+
+## Configuration
+
+<strong>Stores</strong> -> <strong>Configuration</strong> -> ALEKSEON EXTENSIONS -> <strong>Custom Forms</strong>
+
+<ul>
+<li>Email Sender</li>
+<li>Email Template</li>
+<li><strong>Send Email To</strong> - list of receiver email address comma separated.</li>
+</ul>
+
+<table><tr><td>
+<img src="https://i.imgur.com/10Z3dDk.png"/>
+</td></tr></table>
+
+## Form settings
+
+You can enable administrator notifications about new entities on each form separately in field <strong>Notify admin By Email about new entities</strong> in <strong>Confirmation Email</stong> tab.
+
+<table><tr><td>
+<img src="https://i.imgur.com/1m4HjNQ.png"/>
+</td></tr></table>
