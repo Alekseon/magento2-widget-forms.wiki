@@ -1,3 +1,5 @@
+Email Confirmation functionality is added by package: [magento2-custom-forms-email-notification](https://github.com/Alekseon/magento2-custom-forms-email-notification)
+
 For each form You can set confirmation email send to customer after submition in
 <strong>Confirmation email</strong> tab on form edit page. 
 <br>This configuration is available only if <strong>Can use as frontend widget</strong> is set to <strong>yes</strong>.
