@@ -6,7 +6,7 @@ Captcha Validation is added by package:
 WidgetForms use native Magento ReCaptcha solution.
 [https://docs.magento.com/user-guide/stores/security-google-recaptcha.html](https://docs.magento.com/user-guide/stores/security-google-recaptcha.html)
 
-WidgetForms supports all native magento captcha types:
+WidgetForms supports below captcha types:
  - reCAPTCHA v2 ("I am not a robot")
  - reCAPTCHA v2 Invisible
  - reCAPTCHA v3 Invisible
