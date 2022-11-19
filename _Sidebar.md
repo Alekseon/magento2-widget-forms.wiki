@@ -24,13 +24,13 @@
 </p>
 <h3 align="center">Form Input Types</h3>
 <p align="center">
-    <a href="#">Text Field</a><br>
-    <a href="#">Text Area</a><br>
-    <a href="#">Yes/No</a><br>
-    <a href="#">Dropdown</a><br>
-    <a href="#">Multiple Select</a><br>
-    <a href="#">Date</a><br>
-    <a href="#">Image</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Field-Input-Type">Text Field</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Option-Type">Multiple Select</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
 </p>
 <h3 align="center">For Developers</h3>
 <p align="center">
