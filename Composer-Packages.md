@@ -92,7 +92,7 @@ Add widgets with Custom forms to forontend views.
          alt="Total Downloads">
   </a>
   <br>
-  <a href="(https://github.com/Alekseon/magento2-widget-forms-re-captcha">(https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
+  <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
 <p>
 Add Google reCAPTCHA service to protect your widget forms from fraud.
