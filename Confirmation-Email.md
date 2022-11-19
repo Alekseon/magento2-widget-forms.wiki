@@ -51,13 +51,14 @@ Use this identifer in template:
 
 <strong>Notice</strong>: Field identifier is editable, You can always change it to more significant code.
 
-<strong>Notice</strong>: For now, you can use fieldValue directive only for listed below field types:
+<strong>Notice</strong>: You can use fieldValue directive for listed below field types:
 <ul>
 <li>Text Field</li>
 <li>Text Area</li>
 <li>Yes/No</li>
 <li>Dropdown</li>
 <li>Multi Select</li>
+<li>Image</li>
 </ul>
 
 After You have created custom template, you can select it as <strong>Template</strong> in <strong>Customer Confirmation Email</strong>
