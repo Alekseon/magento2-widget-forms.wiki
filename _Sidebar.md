@@ -22,6 +22,16 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/New-Entity-Notification-Email">New Entity Notification Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Confirmation Email</a><br>
 </p>
+<h3 align="center">Form Input Types</h3>
+<p align="center">
+    <a href="#">Text Field</a><br>
+    <a href="#">Text Area</a><br>
+    <a href="#">Yes/No</a><br>
+    <a href="#">Dropdown</a><br>
+    <a href="#">Multiple Select</a><br>
+    <a href="#">Date</a><br>
+    <a href="#">Image</a><br>
+</p>
 <h3 align="center">For Developers</h3>
 <p align="center">
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form programmatically</a><br/>
