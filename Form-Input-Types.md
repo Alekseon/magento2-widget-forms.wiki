@@ -1,25 +1,7 @@
-## Text Field
-
-## Text Area
-
-## Yes/No
-Frontend Input Types
-* Select
-* Radio
-* Checkbox
-
-## Dropdown
-Frontend Input Types
-* Select
-* Radio
-
-## Multiple Select
-Frontend Input Types
-* Multiselect
-* Checkbox Horizontal
-* Checkbox Vertical
-
-## Date
-
-## Image
-
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Field-Input-Type">Text Field</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
