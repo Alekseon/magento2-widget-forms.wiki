@@ -7,16 +7,26 @@ WidgetForms use native Magento ReCaptcha solution.
 [https://docs.magento.com/user-guide/stores/security-google-recaptcha.html](https://docs.magento.com/user-guide/stores/security-google-recaptcha.html)
 
 WidgetForms supports below captcha types:
+ - Magento Captcha<sup>1</sup>
  - reCAPTCHA v2 ("I am not a robot")
  - reCAPTCHA v2 Invisible
  - reCAPTCHA v3 Invisible
 
+<sup>1</sup> Added in alekseon/widget-forms-re-captcha version 100.1.0
+
 ## Enable recaptcha
 
-1. Configure reCAPTCHA service in magento configuration under:
-Stores -> Configuration -> Security -> Google reCAPTCHA Storefront
+1. Configure ReCaptcha
+<ul>
+<li><strong>Google reCAPTCHA</strong> service in magento configuration under:
+<br>
+Stores -> Configuration -> Security -> Google reCAPTCHA Storefront</li>
+<li><strong>Magento Captcha</strong> in magento configuration under:
+<br>
+Stores -> Configuration -> Customers -> Customer Configuration -> CAPTCHA</li>
+</ul>
 
-2. Select Recaptcha type on Form edit page in field "ReCaptcha Type" in "Widget Settings" tab.
+2. Select ReCaptcha type on Form edit page in field "ReCaptcha Type" in "Widget Settings" tab.
 
 
 
