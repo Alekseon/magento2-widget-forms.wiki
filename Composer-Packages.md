@@ -114,6 +114,8 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
 <p>
+This module is responsible for presenting custom forms data on frontend.
+<br>
 For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
 </p>
 
