@@ -6,7 +6,10 @@ Just a simple text input field
 <br>
 </li>
 <li>
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a>
+<br>
+Multi-line text input.
+<br>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a><br>
