@@ -6,7 +6,7 @@ Its just a simple text input field.
 </td></tr></table>
 
 ## Frontend Widget Form view
-- <strng>Text<strong> Input Block Type
+- <strong>Text</strong> Input Block Type
 <table><tr><td>
 <img src="https://i.imgur.com/0R0hxvJ.png"/>
 </td></tr></table>
