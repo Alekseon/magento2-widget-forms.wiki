@@ -6,7 +6,7 @@ Its just a simple text input field:
 ## Input Block Types
 <ul>
 <li><strong>Text</strong> - text input</li>
-<li><strong>Hidden</strong> - hidden input,  makes sense with the default value</li>
+<li><strong>Hidden</strong> - hidden input ( makes sense with the default value)</li>
 <li><strong>Hidden If Has Default Value</strong> - text input or hidden depends if it has default value</li>
 </ul>
 
