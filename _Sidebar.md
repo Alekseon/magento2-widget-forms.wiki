@@ -37,7 +37,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Advanced-Settings">Field Advanced Settings</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Validators">Input Validators</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Default-Values">Default Values</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Option-Source">Field Option Source</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Option-Source">Field Option Source</a><br>
 </p>
 <h3 align="center">For Developers</h3>
 <p align="center">
