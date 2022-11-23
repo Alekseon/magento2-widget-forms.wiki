@@ -1,14 +1,19 @@
-Its just a simple text input field:
+Its just a simple text input field.
+
+## Admin Edit Form view
+<table><tr><td>
+<img src="https://i.imgur.com/lQnM1Q9.png"/>
+</td></tr></table>
+
+## Frontend Widget Form view
+- <strng>Text<strong> Input Block Type
 <table><tr><td>
 <img src="https://i.imgur.com/0R0hxvJ.png"/>
 </td></tr></table>
 
-## Input Block Types
-<ul>
-<li><strong>Text</strong> - text input</li>
-<li><strong>Hidden</strong> - hidden input ( makes sense with the default value)</li>
-<li><strong>Hidden If Has Default Value</strong> - text input or hidden depends if it has default value</li>
-</ul>
+- <strong>Hidden</strong> Input Block Type - hidden input ( makes sense with the default value)
+
+- <strong>Hidden If Has Default Value</strong> Input Block Type - text input or hidden depends if it has default value
 
 ## Input Validator
 Available options for this input type:
