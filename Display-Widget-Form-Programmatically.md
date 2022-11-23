@@ -35,13 +35,14 @@ Optionally You can use below params:
         <argument name="hide_title" xsi:type="boolean">true</argument>
 
 ## In PHP Code
+By Form ID
 
 ````
 echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
            ->setFormId(1)
            ->toHtml();
 ````
-or
+or by Form code
 ````
 echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
            ->setFormIdentifier('my_form_code')
