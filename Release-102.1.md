@@ -2,11 +2,14 @@ Release Date: 2022-10-22
 
 ## Whats new?
 
+### Default values
+- Current Customer Email
+- Current Product
+- Current CMS
+- Static Text
 
-- current product default value
-- customer email default value
-- hidden text input type block
-- form identifier parameter for widget
-- create getter methods for success and failure message
-- current cms page default value provider
-- default text defaul value provider
+### Input Types
+- Hidden
+
+### Others
+- Form Identifier
