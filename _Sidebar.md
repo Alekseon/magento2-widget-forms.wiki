@@ -46,3 +46,4 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a><br/>
 </p>
+<h3 align="center">Releases</h3>
