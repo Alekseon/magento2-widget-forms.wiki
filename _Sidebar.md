@@ -47,3 +47,6 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a><br/>
 </p>
 <h3 align="center">Releases</h3>
+<p align="center">
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.1">Release 102.1 [2022 10 22]</a><br/>
+</p>
