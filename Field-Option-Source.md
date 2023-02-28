@@ -1,4 +1,4 @@
-Options Source is available only for save fields for below input types:
+Options Source is available only for fields with below input types:
 * Dropdown
 * Multiple Select
 
