@@ -45,6 +45,7 @@ List of pre-defined options.
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
+Image Uploader
 <table><tr><td>
 <img src="https://i.imgur.com/Zcw2KXz.png"/>
 </td></tr></table>
