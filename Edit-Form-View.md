@@ -16,26 +16,29 @@
 <table><tr><td>
 <img src="https://i.imgur.com/BF0rThj.png"/>
 </td></tr></table>
-<ul>
 For internal use. You can keep here any important information about form, for example what is its purpose or where it is used on frontend.
-</ul>
 
 ## Form Fields
 
-## Confirmation Email
-### Admin Confirmation Email
+<table><tr><td>
+<img src="https://i.imgur.com/jWGHQXZ.png"/>
+</td></tr></table>
+
+Here You can manage form fields.
 <ul>
-<li><strong>Notify admin By Email about new entities</strong></li>
+<li><strong>Field Label</strong> - Name of input field</li>
+<li><strong>Frontend Input</strong> - Slelect one of <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">Input Types</a></li>
+<li><strong>Is Required</strong> - set if input value is required</li>
+<li><strong>Sort Order</strong> -  sort fields by this value ascending</li>
 </ul>
 
+
+## Confirmation Email
+### Admin Confirmation Email
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/New-Entity-Notification-Email">Notify admin By Email about new entities</a>
+
 ### Customer Confirmation Email
-<ul>
-<li><strong>Send confirmation Email to customer</strong></li>
-<li><strong>Email field</strong></li>
-<li><strong>Sender</strong></li>
-<li><strong>Template</strong></li>
-<li><strong>Copy To</strong></li>
-</ul>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Customer Confirmation Email</a>
 
 ## Widget Settings
 <ul>
