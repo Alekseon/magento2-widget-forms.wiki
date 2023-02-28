@@ -12,7 +12,9 @@ Multi-line text input.
 <br>
 </li>
 <li>
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a>
+<br>
+Input with options Yes/No.
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a><br>
