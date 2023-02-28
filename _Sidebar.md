@@ -31,6 +31,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a><br>
 </p>
 <h3 align="center">Advanced Knowledge</h3>
 <p align="center">
