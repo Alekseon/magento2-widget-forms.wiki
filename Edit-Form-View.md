@@ -41,6 +41,7 @@ Here You can manage form fields.
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Customer Confirmation Email</a>
 
 ## Widget Settings
+<span>This tab is visible only when <strong>Can use as frontend widget</strong> is <strong>Yes</strong></span>
 <ul>
 <li><strong>Frontend Form Description</strong></li>
 <li><strong>Submit Button Label</strong></li>
@@ -49,6 +50,7 @@ Here You can manage form fields.
 </ul>
 
 ## Newsletter Settings 
+<span>This tab is visible only when <strong>Can use as frontend widget</strong> is <strong>Yes</strong></span>
 <ul>
 <li><strong>Subscribe to newletter</strong></li>
 <li><strong>Email field</strong></li>
