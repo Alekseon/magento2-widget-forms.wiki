@@ -33,11 +33,26 @@ List of pre-defined options.
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a><br>
+<table><tr><td>
+<img src="https://i.imgur.com/P3ctP5V.png"/>
+</td></tr></table>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a><br>
+<table><tr><td>
+<img src="https://i.imgur.com/ao58FWI.png"/>
+</td></tr></table>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
+<table><tr><td>
+<img src="https://i.imgur.com/Zcw2KXz.png"/>
+</td></tr></table>
+</li>
+<li>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a><br>
+<table><tr><td>
+<img src="https://i.imgur.com/Qd0p94r.png"/>
+</td></tr></table>
 </li>
 </ul>
