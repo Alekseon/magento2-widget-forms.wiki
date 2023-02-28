@@ -43,15 +43,14 @@ Here You can manage form fields.
 ## Widget Settings
 <span>This tab is visible only when <strong>Can use as frontend widget</strong> is <strong>Yes</strong></span>
 <ul>
-<li><strong>Frontend Form Description</strong></li>
-<li><strong>Submit Button Label</strong></li>
-<li><strong>Form Submit Success Title</strong></li>
-<li><strong>ReCaptcha Type</strong></li>
+<li><strong>Frontend Form Description</strong> - description which can be displayed on frontend widget</li>
+<li><strong>Submit Button Label</strong> - replace default label <strong>Submit</strong> by Your own</li>
+<li><strong>Form Submit Success Title</strong> - replace default title <strong>Success</strong> by Your own</li>
+<li><strong>Form Submit Success Message</strong> - replace default message <strong>Thank You!</strong> by Your own</li>
+<li><strong>Enable Multiple Steps</strong></li>
+<li><strong>ReCaptcha Type</strong> - set reCapthca type. Read more: <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">reCAPTCHA Validation</a></li>
 </ul>
 
 ## Newsletter Settings 
 <span>This tab is visible only when <strong>Can use as frontend widget</strong> is <strong>Yes</strong></span>
-<ul>
-<li><strong>Subscribe to newletter</strong></li>
-<li><strong>Email field</strong></li>
-</ul>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Newsletter-Subscription">Newsletter Subscription</a>
