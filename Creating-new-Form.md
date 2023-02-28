@@ -22,7 +22,7 @@ Create new form by "Add New Form"
 <li><b>Can use as frontend widget</b> - if yes then form can be used as Widget</li>
 </ul>
 
-<h2>Form Fields Tab</h2>
+<h2>Form Fields Section</h2>
 <table><tr><td>
 <img src="https://i.imgur.com/S95iYdc.png"/>
 </td></tr></table>
@@ -33,5 +33,5 @@ Create new form by "Add New Form"
 <li><b>Sort Order</b> - fields are sorted ascending by Sort Order value</li>
 </ul>
 
-<h2>Confirmation email Tab</h2>
+<h2>Confirmation email Section</h2>
 Configuration for email notifications.
