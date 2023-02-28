@@ -15,7 +15,7 @@ For developers: [Custom Options Source](https://github.com/Alekseon/magento2-wid
 
 <h3>Default Attribute Options</h3>
 
-If "Default Attribute Options" is selected You can go open "Advanced Settings" to define Your own options.
+If <strong>Default Attribute Options</strong> is selected You can go to <strong>Advanced Settings</strong> to define Your own options.
 
 <table><tr><td>
 <img src="https://i.imgur.com/hGW33Zl.png"/>
