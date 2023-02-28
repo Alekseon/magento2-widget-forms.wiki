@@ -3,21 +3,33 @@
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Field-Input-Type">Text Field</a>
 <br>
 Just a simple text input field
-<br>
+<table><tr><td>
+<img src="https://i.imgur.com/lQnM1Q9.png"/>
+</td></tr></table>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a>
 <br>
 Multi-line text input.
-<br>
+<table><tr><td>
+<img src="https://i.imgur.com/Eh9zssV.png"/>
+</td></tr></table>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a>
 <br>
 Input with options Yes/No.
+<table><tr><td>
+<img src="https://i.imgur.com/yz9IcRG.png"/>
+</td></tr></table>
 </li>
 <li>
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a>
+<br>
+List of pre-defined options.
+<table><tr><td>
+<img src="https://i.imgur.com/R0enZ0c.png"/>
+</td></tr></table>
 </li>
 <li>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a><br>
