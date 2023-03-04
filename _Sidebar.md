@@ -50,4 +50,5 @@
 <h3 align="center">Release notes</h3>
 <p align="center">
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.1">102.1</a><br/>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.2">102.2</a><br/>
 </p>
