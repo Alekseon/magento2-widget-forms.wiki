@@ -6,6 +6,7 @@ graph TD;
     CustomFormsBuilder-->WidgetForms:::baseModule;
     CustomFormsEmailNotification:::addonModule-->CustomFormsBuilder;
     CustomFormsFrontend:::addonModule-->CustomFormsBuilder;
+    CustomFormsStatistics:::addonModule-->CustomFormsBuilder;
     WidgetFormsReCaptcha:::addonModule-->WidgetForms;
     HyväCompatModule-->WidgetForms;
     classDef baseModule fill:#9f6;
@@ -117,6 +118,25 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
 This module is responsible for presenting custom forms data on frontend.
 <br>
 For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
+</p>
+
+## Custom Forms Statistics
+<p>
+  <a href="https://packagist.org/packages/alekseon/widget-forms-statistics">
+    <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <a href="https://packagist.org/packages/alekseon/widget-forms-statistics/stats">
+    <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
+         alt="Total Downloads">
+  </a>
+  <br>
+  <a href="https://github.com/Alekseon/magento2-custom-forms-statistics">https://github.com/Alekseon/magento2-custom-forms-statistics</a>
+</p>
+<p>
+View with statistics for custom forms.
+<br>
+For <strong>Custom Forms Builder</strong> in version <strong>102.3.0</strong> and above
 </p>
 
 ## Hyvä Compat Module
