@@ -23,6 +23,8 @@ Use Star-Rating to create your form.
 <img src="https://i.imgur.com/2dsVX2l.png"/>
 </td></tr></table>
 
+You can find list of all input types <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Input-Types">here</a>.
+
 ### Statistics page
 
 Form record statistics
