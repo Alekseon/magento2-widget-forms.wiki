@@ -32,6 +32,8 @@ Form record statistics
 <img src="https://i.imgur.com/8FrtTao.png"/>
 </td></tr></table>
 
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Statistics">More about Statistics</a>
+
 ### Disabling fields
 
 Disable fields if they are no longer useful.
