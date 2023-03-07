@@ -21,6 +21,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/New-Entity-Notification-Email">New Entity Notification Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Confirmation Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Newsletter-Subscription">Newsletter Subscription</a>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Statistics">Form-Statistics</a>
 </p>
 <h3 align="center">Form Input Types</h3>
 <p align="center">
