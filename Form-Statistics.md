@@ -18,11 +18,21 @@ First chart shows how many records have been added each day.
 </td></tr></table>
 
 ### Radial Chart
+For Input Types:
+<ul>
+<li><a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a></li>
+<li><a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a></li>
+<li><a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a></li>
+</ul>
 <table><tr><td>
 <img src="https://i.imgur.com/X3E9Foa.png"/>
 </td></tr></table>
 
 ### Bar Chart
+For Input Types:
+<ul>
+<li><a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a></li>
+</ul>
 <table><tr><td>
 <img src="https://i.imgur.com/M8WYGsD.png"/>
 </td></tr></table>
