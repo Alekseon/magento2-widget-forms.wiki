@@ -29,16 +29,16 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Text-Area-Input-Type">Text Area</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Yes-No-Input-Type">Yes/No</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a> (soon)<br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a> (soon)<br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a> (soon)<br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a><br>
 </p>
 <h3 align="center">Advanced Knowledge</h3>
 <p align="center">
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Advanced-Settings">Field Advanced Settings</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Validators">Input Validators</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Default-Values">Default Values</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Advanced-Settings">Field Advanced Settings</a> (soon)<br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Validators">Input Validators</a> (soon)<br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Default-Values">Default Values</a> (soon)<br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Option-Source">Field Option Source</a><br>
 </p>
 <h3 align="center">For Developers</h3>
@@ -46,7 +46,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form programmatically</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a><br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a> (soon)<br/>
 </p>
 <h3 align="center">Release notes</h3>
 <p align="center">
