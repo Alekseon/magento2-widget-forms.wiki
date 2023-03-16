@@ -59,3 +59,7 @@ The Magento platform provides only one form, the contact form on the “Contact 
 <li>"Thank You" email with Your own template for customer</li>
 <li>and more...
 </ul>
+
+<h2 align="center">Demo</h2>  
+
+<a target="_blank" href="https://widget-forms.alekseon.com/">https://widget-forms.alekseon.com/</a>
