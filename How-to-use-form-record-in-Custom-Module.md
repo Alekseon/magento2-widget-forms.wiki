@@ -12,12 +12,12 @@ public function __construct(
 }
 ````
 
-Set <strong>Form Identifier</strong> to get form by FormRepository class:
+Set <strong>Form Identifier</strong> to get form entity by FormRepository class:
 
 ````
 $form = $this->formRepository->getByIdentifier('example_form');
 ````
-it is also possible to get orm by ID:
+it is also possible to get form entity by ID:
 ````
 $form = $this->formRepository->getById($id);
 
