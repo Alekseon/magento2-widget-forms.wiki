@@ -43,7 +43,9 @@
 </p>
 <h3 align="center">For Developers</h3>
 <p align="center">
+
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form programmatically</a><br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/How-to-use-form-record-in-Custom-Module">How to use form record in Custom Module</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br/>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a> (soon)<br/>
