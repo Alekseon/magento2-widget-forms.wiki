@@ -58,6 +58,10 @@ This extension let you create custom forms in Admin panel.
          alt="Total Downloads">
   </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml/badge.svg" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
 </p>
 <p>
