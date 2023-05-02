@@ -23,12 +23,14 @@ graph TD;
     <img src="https://poser.pugx.org/alekseon/alekseon-eav/downloads"
          alt="Total Downloads">
   </a>
+<br>
    <a href="https://GitHub.com/Alekseon/AlekseonEav/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/AlekseonEav.svg" alt="">
    </a>
    <a href="https://GitHub.com/Alekseon/AlekseonEav/pull"> 
     <img src="https://img.shields.io/github/issues-pr/Alekseon/AlekseonEav.svg" alt="">
    </a>
+<br>
    <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
@@ -52,6 +54,7 @@ This is the core  module of the extension. It creates entities and attributes da
     <img src="https://poser.pugx.org/alekseon/custom-forms-builder/downloads"
          alt="Total Downloads">
   </a>
+  <br>
    <a href="https://GitHub.com/Alekseon/magento2-custom-forms-builder/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-builder.svg" alt="">
    </a>
@@ -75,12 +78,14 @@ This extension let you create custom forms in Admin panel.
     <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
          alt="Total Downloads">
   </a>
+   <br>
    <a href="https://GitHub.com/Alekseon/magento2-widget-forms/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms.svg" alt="">
    </a>
    <a href="https://GitHub.com/Alekseon/magento2-widget-forms/pull"> 
     <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms.svg" alt="">
    </a>
+   <br>
    <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
@@ -104,6 +109,7 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/custom-forms-email-notification/downloads"
          alt="Total Downloads">
   </a>
+   <br>
    <a href="https://GitHub.com/Alekseon/magento2-custom-forms-email-notification/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-email-notification.svg" alt="">
    </a>
@@ -128,6 +134,7 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/downloads"
          alt="Total Downloads">
   </a>
+   <br>
    <a href="https://GitHub.com/Alekseon/magento2-widget-forms-re-captcha/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms-re-captcha.svg" alt="">
    </a>
@@ -153,6 +160,7 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
     <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
          alt="Total Downloads">
   </a>
+   <br>
    <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-frontend.svg" alt="">
    </a>
@@ -178,12 +186,14 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> an
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
          alt="Total Downloads">
   </a>
+   <br>
    <a href="https://GitHub.com/Alekseon/magento2-custom-forms-statistics/issues/"> 
     <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-statistics.svg" alt="">
    </a>
    <a href="https://GitHub.com/Alekseon/magento2-custom-forms-statistics/pull"> 
     <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-statistics.svg" alt="">
    </a>
+   <br>
    <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
