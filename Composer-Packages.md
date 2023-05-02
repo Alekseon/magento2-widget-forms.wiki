@@ -142,6 +142,12 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> an
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/integration.yml/badge.svg?branch=master" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics">https://github.com/Alekseon/magento2-custom-forms-statistics</a>
 </p>
