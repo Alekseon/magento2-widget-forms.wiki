@@ -87,6 +87,10 @@ Add widgets with Custom forms to forontend views.
          alt="Total Downloads">
   </a>
   <br>
+   <a href="ttps://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification">https://github.com/Alekseon/magento2-custom-forms-email-notification</a>
 </p>
 <ul>
