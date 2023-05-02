@@ -59,7 +59,7 @@ This extension let you create custom forms in Admin panel.
   </a>
   <br>
    <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml/badge.svg" alt="">
+    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
    </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
@@ -98,7 +98,7 @@ Add widgets with Custom forms to forontend views.
   </a>
   <br>
    <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml/badge.svg" alt="">
+    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
    </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
@@ -138,6 +138,10 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> an
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
          alt="Total Downloads">
   </a>
+  <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics">https://github.com/Alekseon/magento2-custom-forms-statistics</a>
 </p>
