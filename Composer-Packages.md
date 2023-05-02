@@ -23,7 +23,6 @@ graph TD;
     <img src="https://poser.pugx.org/alekseon/alekseon-eav/downloads"
          alt="Total Downloads">
   </a>
-  <br>
    <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
@@ -64,7 +63,6 @@ This extension let you create custom forms in Admin panel.
     <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
          alt="Total Downloads">
   </a>
-  <br>
    <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
