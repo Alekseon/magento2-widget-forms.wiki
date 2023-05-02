@@ -175,6 +175,12 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
     <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-frontend.svg" alt="">
    </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/mmagento2-custom-forms-frontend/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
+    <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
 <p>
