@@ -23,6 +23,12 @@ graph TD;
     <img src="https://poser.pugx.org/alekseon/alekseon-eav/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/AlekseonEav/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/AlekseonEav.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/AlekseonEav/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/AlekseonEav.svg" alt="">
+   </a>
    <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
@@ -46,6 +52,12 @@ This is the core  module of the extension. It creates entities and attributes da
     <img src="https://poser.pugx.org/alekseon/custom-forms-builder/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-builder/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-builder.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-builder/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-builder.svg" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
 </p>
@@ -63,6 +75,12 @@ This extension let you create custom forms in Admin panel.
     <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms.svg" alt="">
+   </a>
    <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
@@ -86,6 +104,12 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/custom-forms-email-notification/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-email-notification/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-email-notification.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-email-notification/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-email-notification.svg" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification">https://github.com/Alekseon/magento2-custom-forms-email-notification</a>
 </p>
@@ -104,6 +128,12 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-re-captcha/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms-re-captcha.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-re-captcha/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms-re-captcha.svg" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
@@ -123,6 +153,12 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
     <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-frontend.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-frontend.svg" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
@@ -142,6 +178,12 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> an
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
          alt="Total Downloads">
   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-statistics/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-statistics.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-statistics/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-statistics.svg" alt="">
+   </a>
    <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
