@@ -61,6 +61,9 @@ This extension let you create custom forms in Admin panel.
    <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml"> 
     <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
+   <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/integration.yml/badge.svg?branch=master" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
 </p>
