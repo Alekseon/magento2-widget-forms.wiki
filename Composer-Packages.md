@@ -142,6 +142,13 @@ Add widgets with Custom forms to forontend views.
     <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms-re-captcha.svg" alt="">
    </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
+   </a>
+   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
 <p>
