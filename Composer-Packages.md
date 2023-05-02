@@ -97,6 +97,10 @@ Add widgets with Custom forms to forontend views.
          alt="Total Downloads">
   </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml/badge.svg" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
 <p>
