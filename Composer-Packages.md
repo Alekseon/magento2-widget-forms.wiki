@@ -24,6 +24,13 @@ graph TD;
          alt="Total Downloads">
   </a>
   <br>
+   <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/integration.yml/badge.svg?branch=master" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/AlekseonEav">https://github.com/Alekseon/AlekseonEav</a>
 </p>
 <p>
