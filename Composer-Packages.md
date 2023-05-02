@@ -45,6 +45,10 @@ This is the core  module of the extension. It creates entities and attributes da
          alt="Total Downloads">
   </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
 </p>
 <p>
