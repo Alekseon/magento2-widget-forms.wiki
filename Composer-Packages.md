@@ -24,10 +24,6 @@ graph TD;
          alt="Total Downloads">
   </a>
   <br>
-   <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
-   </a>
-  <br>
   <a href="https://github.com/Alekseon/AlekseonEav">https://github.com/Alekseon/AlekseonEav</a>
 </p>
 <p>
@@ -44,10 +40,6 @@ This is the core  module of the extension. It creates entities and attributes da
     <img src="https://poser.pugx.org/alekseon/custom-forms-builder/downloads"
          alt="Total Downloads">
   </a>
-  <br>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
-   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
 </p>
@@ -66,8 +58,8 @@ This extension let you create custom forms in Admin panel.
          alt="Total Downloads">
   </a>
   <br>
-   <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
+   <a href="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
    </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms">https://github.com/Alekseon/magento2-widget-forms</a>
@@ -87,10 +79,6 @@ Add widgets with Custom forms to forontend views.
          alt="Total Downloads">
   </a>
   <br>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
-   </a>
-  <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification">https://github.com/Alekseon/magento2-custom-forms-email-notification</a>
 </p>
 <ul>
@@ -108,10 +96,6 @@ Add widgets with Custom forms to forontend views.
     <img src="https://poser.pugx.org/alekseon/widget-forms-re-captcha/downloads"
          alt="Total Downloads">
   </a>
-  <br>
-   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms-re-captcha/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
-   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-widget-forms-re-captcha">https://github.com/Alekseon/magento2-widget-forms-re-captcha</a>
 </p>
@@ -132,10 +116,6 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
          alt="Total Downloads">
   </a>
   <br>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
-   </a>
-  <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
 <p>
@@ -154,10 +134,6 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> an
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/downloads"
          alt="Total Downloads">
   </a>
-  <br>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/m2-actions-test.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-statistics/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
-   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-statistics">https://github.com/Alekseon/magento2-custom-forms-statistics</a>
 </p>
