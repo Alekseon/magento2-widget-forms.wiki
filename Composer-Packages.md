@@ -62,6 +62,12 @@ This is the core  module of the extension. It creates entities and attributes da
     <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-builder.svg" alt="">
    </a>
   <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/coding-standard.yml/badge.svg?branch=master" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-builder/actions/workflows/integration.yml/badge.svg?branch=master" alt="">
+    <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-builder">https://github.com/Alekseon/magento2-custom-forms-builder</a>
 </p>
 <p>
@@ -179,7 +185,7 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
     <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
    </a>
    <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml"> 
-    <img src="https://github.com/Alekseon/mmagento2-custom-forms-frontend/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
+    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
     <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
