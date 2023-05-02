@@ -87,7 +87,7 @@ Add widgets with Custom forms to forontend views.
          alt="Total Downloads">
   </a>
   <br>
-   <a href="ttps://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml"> 
+   <a href="https://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml"> 
     <img src="https://github.com/Alekseon/magento2-custom-forms-email-notification/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
    </a>
   <br>
@@ -131,6 +131,10 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
     <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
          alt="Total Downloads">
   </a>
+  <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/m2-actions-test.yml/badge.svg?branch=main" alt="">
+   </a>
   <br>
   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
 </p>
