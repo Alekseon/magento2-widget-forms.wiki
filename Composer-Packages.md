@@ -1,4 +1,4 @@
-## Packages Relations Graph
+## Packages Dependency relationships Graph
 
 ```mermaid
 graph TD;
