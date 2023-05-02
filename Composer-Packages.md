@@ -24,6 +24,10 @@ graph TD;
          alt="Total Downloads">
   </a>
   <br>
+   <a href="https://github.com/Alekseon/AlekseonEav/actions/workflows/m2-actions-test.yml"> 
+    <img src="https://github.com/Alekseon/AlekseonEav/actions/workflows/m2-actions-test.yml/badge.svg?branch=master" alt="">
+   </a>
+  <br>
   <a href="https://github.com/Alekseon/AlekseonEav">https://github.com/Alekseon/AlekseonEav</a>
 </p>
 <p>
