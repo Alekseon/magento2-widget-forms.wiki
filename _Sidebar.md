@@ -21,7 +21,8 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/New-Entity-Notification-Email">New Entity Notification Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Confirmation-Email">Confirmation Email</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Newsletter-Subscription">Newsletter Subscription</a><br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Statistics">Form Statistics</a>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Form-Statistics">Form Statistics</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Permissions">Permissions</a> (soon)<br>
 </p>
 <h3 align="center">Form Input Types</h3>
 <p align="center">
@@ -32,7 +33,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multiple-Select-Input-Type">Multiple Select</a> (soon)<br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Date-Input-Type">Date</a> (soon)<br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Image-Input-Type">Image</a> (soon)<br>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Rating">Rating</a><br>    
 </p>
 <h3 align="center">Advanced Knowledge</h3>
 <p align="center">
