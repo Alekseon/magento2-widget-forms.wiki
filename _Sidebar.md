@@ -4,12 +4,13 @@
 
 <h3 align="center">Widget Form</h3>
 <p align="center">
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages">Composer Packages</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates">Installation & Updates</a><br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages">Composer Packages</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates">Installation & Updates</a><br>
 </p>
 <h3 align="center">Examples of usage</h3>
 <p align="center">
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Ask-About-Product">Ask About Product</a><br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Ask-About-Product">Ask About Product</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Multi-step-Survey">Multi-step Survey</a> (soon)<br>
 </p>
 <h3 align="center">Basic Knowledge</h3>
 <p align="center">
@@ -44,14 +45,14 @@
 </p>
 <h3 align="center">For Developers</h3>
 <p align="center">
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form programmatically</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/How-to-use-form-record-in-Custom-Module">How to use form record in Custom Module</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br/>
-    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a> (soon)<br/>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Display-Widget-Form-Programmatically">Display Widget Form programmatically</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/How-to-use-form-record-in-Custom-Module">How to use form record in Custom Module</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a> (soon)<br>
 </p>
 <h3 align="center">Release notes</h3>
 <p align="center">
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.2">102.2</a><br/>
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.1">102.1</a><br/>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.2">102.2</a><br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Release-102.1">102.1</a><br>
 </p>
