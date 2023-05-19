@@ -1,14 +1,15 @@
-Input with options Yes/No.
+Input with options Yes/No. This field cannot be empty, it always has value <strong>Yes</strong> or <strong>No</strong>.
+If You want to have optional field "yes/no" then You should use <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Dropdown-Input-Type">Dropdown</a> Input Type.
 
 ## Admin Edit Form view
 <table><tr><td>
-<img src="https://i.imgur.com/yz9IcRG.png"/>
+<img src="https://i.imgur.com/A0Y2LYp.png"/>
 </td></tr></table>
 
 ## Frontend Widget Form view
 - <strong>Select</strong> Input Block Type
 <table><tr><td>
-<img src="https://i.imgur.com/3do8Hh3.png"/>
+<img src="https://i.imgur.com/2wOGJC2.png"/>
 </td></tr></table>
 
 - <strong>Radio</strong> Input Block Type
