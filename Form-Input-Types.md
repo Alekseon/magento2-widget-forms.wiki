@@ -20,7 +20,7 @@ Multi-line text input.
 <br>
 Input with options Yes/No.
 <table><tr><td>
-<img src="https://i.imgur.com/yz9IcRG.png"/>
+<img src="https://i.imgur.com/A0Y2LYp.png"/>
 </td></tr></table>
 </li>
 <li>
