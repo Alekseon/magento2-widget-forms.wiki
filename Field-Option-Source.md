@@ -10,8 +10,9 @@ By default You can choose between:
 * [Default Attribute Options](https://github.com/Alekseon/magento2-widget-forms/wiki/Field-Option-Source#default-attribute-options)
 * All Countries
 * Website Allow Countries
+* Yes/No
 
-For developers: [Custom Options Source](https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source)
+For developers, its possible to define custom option source: [Custom Options Source](https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source)
 
 <h3>Default Attribute Options</h3>
 
