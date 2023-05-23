@@ -1,4 +1,4 @@
-Goals:
+## Goals
 <ul>
 <li>"Ask About Product" form on all product pages.</li>
 <li>Email input displayed only for guests</li>
