@@ -57,10 +57,12 @@ Read more about form input types <a target="_blank" href="https://github.com/Ale
 ## 3. Add options to Dropdown Fields
 
 Lets add options to <strong>Dropdown</strong> fields. Options can be added only to seved fields, so <strong>save</strong> form before.
+<br>
+We have 2 fields with dropdown options:
 
-<strong>How do You rate our products?</strong>
+### How do You rate our products?
 
-<strong>Is this first time You have visited the website?</strong>
+### Is this first time You have visited the website?
 
 ## 4. Enable Multisteps
 
