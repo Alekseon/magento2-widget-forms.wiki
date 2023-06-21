@@ -3,11 +3,11 @@
 ```mermaid
 graph TD;
     AlekseonEav:::baseModule-->CustomFormsBuilder:::baseModule;
-    CustomFormsBuilder-->WidgetForms:::baseModule;
+    CustomFormsBuilder-->CustomFormsFrontend:::baseModule;
     CustomFormsEmailNotification:::addonModule-->CustomFormsBuilder;
-    CustomFormsFrontend:::addonModule-->CustomFormsBuilder;
+    CustomFormsFrontend:::baseModule-->WidgetForms;
     CustomFormsStatistics:::addonModule-->CustomFormsBuilder;
-    WidgetFormsReCaptcha:::addonModule-->WidgetForms;
+    WidgetFormsReCaptcha:::addonModule-->WidgetForms:::baseModule;
     HyväCompatModule-->WidgetForms;
     classDef baseModule fill:#9f6;
     classDef addonModule fill:#69f;
