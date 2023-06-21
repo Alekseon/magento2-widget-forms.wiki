@@ -75,6 +75,39 @@ This is the core  module of the extension. It creates entities and attributes da
 This extension let you create custom forms in Admin panel.
 </p>
 
+## Custom Forms Frontend
+<p>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/v/stable"
+         alt="Latest Stable Version">
+  </a>
+  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend/stats">
+    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
+         alt="Total Downloads">
+  </a>
+   <br>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-frontend.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-frontend.svg" alt="">
+   </a>
+  <br>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
+    </a>
+    <br>
+  <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
+</p>
+<p>
+This module is responsible for presenting custom forms data on frontend.
+<br>
+For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
+</p>
+
 ## Widget Forms
 <p>
   <a href="https://packagist.org/packages/alekseon/widget-forms">
@@ -169,39 +202,6 @@ Add widgets with Custom forms to forontend views.
 Add Google reCAPTCHA service to protect your widget forms from fraud.
 <br>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
-</p>
-
-## Custom Forms Frontend
-<p>
-  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend">
-    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/v/stable"
-         alt="Latest Stable Version">
-  </a>
-  <a href="https://packagist.org/packages/alekseon/custom-forms-frontend/stats">
-    <img src="https://poser.pugx.org/alekseon/custom-forms-frontend/downloads"
-         alt="Total Downloads">
-  </a>
-   <br>
-   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/issues/"> 
-    <img src="https://img.shields.io/github/issues/Alekseon/magento2-custom-forms-frontend.svg" alt="">
-   </a>
-   <a href="https://GitHub.com/Alekseon/magento2-custom-forms-frontend/pull"> 
-    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-custom-forms-frontend.svg" alt="">
-   </a>
-  <br>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
-   </a>
-   <a href="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml"> 
-    <img src="https://github.com/Alekseon/magento2-custom-forms-frontend/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
-    </a>
-    <br>
-  <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">https://github.com/Alekseon/magento2-custom-forms-frontend</a>
-</p>
-<p>
-This module is responsible for presenting custom forms data on frontend.
-<br>
-For <strong>Custom Forms Builder</strong> in version <strong>102.2.0</strong> and above
 </p>
 
 ## Custom Forms Statistics
