@@ -229,6 +229,4 @@ For <strong>Custom Forms Builder</strong> in version <strong>102.3.0</strong> an
 </p>
 <p>
 Optional extention for Hyvä Compatibility
-<br>
-Notice: Compatible with Widget Forms in version 102.3.*
 </p>
