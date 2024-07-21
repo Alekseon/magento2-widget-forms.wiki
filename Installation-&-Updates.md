@@ -7,6 +7,13 @@ composer require alekseon/widget-forms
 bin/magento setup:upgrade  
 ```  
 
+## Hyvä Compat Module Installation
+```
+composer require hyva-themes/magento2-alekseon-widget-forms
+bin/magento setup:upgrade
+```
+more: https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-alekseon-widget-forms
+
 ## Updates
 
 Packages can be update separatelly by following order:
