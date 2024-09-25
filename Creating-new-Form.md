@@ -22,7 +22,7 @@ Create new form by "Add New Form"
 <li><b>Can use as frontend widget</b> - if yes then form can be used as Widget</li>
 </ul>
 
-<h2>Form Fields Section</h2>
+<h2>Form Fields Tab</h2>
 <table><tr><td>
 <img src="https://i.imgur.com/S95iYdc.png"/>
 </td></tr></table>
@@ -33,5 +33,13 @@ Create new form by "Add New Form"
 <li><b>Sort Order</b> - fields are sorted ascending by Sort Order value</li>
 </ul>
 
-<h2>Confirmation email Section</h2>
+<h2>Confirmation email Tab</h2>
 Configuration for email notifications.
+
+<h2>Widget Settings</h2>
+<li><b>Frontend Form Description</b></li>
+<li><b>Submit Button Label</b></li>
+<li><b>Form Submit Success Title</b></li>
+<li><b>Form Submit Success Message</b> - content which will be displayed after succesfully form submition. You can just put success message here or insert CMS Block. In message content You can also use <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-Variables">Template Variables</a> to use form values</li>
+<li><b>ReCaptcha Type</b> - <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">reCAPTCHA-Validation</a></li>
+<li><b>Enable Multiple Steps</b></li>
