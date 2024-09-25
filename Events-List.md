@@ -1,0 +1,7 @@
+- alekseon_widget_form_prepare_layout
+
+- alekseon_custom_form_after_add_field_fieldset
+
+- alekseon_widget_form_after_subscribe
+
+- alekseon_widget_form_after_submit
