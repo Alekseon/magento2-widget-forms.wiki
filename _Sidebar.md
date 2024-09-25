@@ -50,6 +50,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Custom-Options-Source">Custom Options Source</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Input-Params">Input Params</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-overrides">Template overrides</a> (soon)<br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Events-List">Events List</a><br>
 </p>
 <h3 align="center">Release notes</h3>
 <p align="center">
