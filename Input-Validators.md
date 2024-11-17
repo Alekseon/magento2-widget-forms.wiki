@@ -3,3 +3,5 @@
 ## Number
 
 ## Max Length
+
+## Postal Code
