@@ -8,6 +8,7 @@ graph TD;
     CustomFormsFrontend:::baseModule-->WidgetForms;
     CustomFormsStatistics:::addonModule-->CustomFormsBuilder;
     WidgetFormsReCaptcha:::addonModule-->WidgetForms:::baseModule;
+    WidgetFormsCloudflareTurnstile-->WidgetFormsReCaptcha:::baseModule;
     HyväCompatModule-->WidgetForms;
     classDef baseModule fill:#9f6;
     classDef addonModule fill:#69f;
@@ -192,37 +193,6 @@ Add Google reCAPTCHA service to protect your widget forms from fraud.
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
 </p>
 
-## Widget Forms Cloudflare Turnstile
-<p>
-    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/v/stable"
-         alt="Latest Stable Version">
-    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/downloads"
-         alt="Total Downloads">
-     <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
-     <img alt="GitHub forks" src="https://img.shields.io/github/forks/alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
-   <br>
-   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/issues/"> 
-    <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms-cloudflare-turnstile.svg" alt="">
-   </a>
-   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/pull"> 
-    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms-cloudflare-turnstile.svg" alt="">
-   </a>
-  <br>
-   <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/coding-standard.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
-   </a>
-   <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/integration.yml"> 
-    <img src="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
-   </a>
-   <br>
-  <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile">https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile</a>
-</p>
-<p>
-Cloudflare Turnstile
-<br>
-<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
-</p>
-
 ## Custom Forms Statistics
 <p>
     <img src="https://poser.pugx.org/alekseon/widget-forms-statistics/v/stable"
@@ -254,10 +224,41 @@ View with statistics for custom forms.
 For <strong>Custom Forms Builder</strong> in version <strong>102.3.0</strong> and above
 </p>
 
-## Hyvä Compat Module
+## [OPTIONAL] Hyvä Compat Module
 <p>
   <a href="https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-alekseon-widget-forms">https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-alekseon-widget-forms</a>
 </p>
 <p>
 Optional extention for Hyvä Compatibility
+</p>
+
+## [OPTIONAL] Widget Forms Cloudflare Turnstile
+<p>
+    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/v/stable"
+         alt="Latest Stable Version">
+    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/downloads"
+         alt="Total Downloads">
+     <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
+     <img alt="GitHub forks" src="https://img.shields.io/github/forks/alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
+   <br>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/issues/"> 
+    <img src="https://img.shields.io/github/issues/Alekseon/magento2-widget-forms-cloudflare-turnstile.svg" alt="">
+   </a>
+   <a href="https://GitHub.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/pull"> 
+    <img src="https://img.shields.io/github/issues-pr/Alekseon/magento2-widget-forms-cloudflare-turnstile.svg" alt="">
+   </a>
+  <br>
+   <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/coding-standard.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/coding-standard.yml/badge.svg?branch=main" alt="">
+   </a>
+   <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/integration.yml"> 
+    <img src="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile/actions/workflows/integration.yml/badge.svg?branch=main" alt="">
+   </a>
+   <br>
+  <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile">https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile</a>
+</p>
+<p>
+Cloudflare Turnstile
+<br>
+<a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
 </p>
