@@ -39,4 +39,5 @@ composer require alekseon/widget-forms-cloudflare-turnstile
 bin/magento setup:upgrade  
 ```  
 
+This module requires [magento2-widget-forms-re-captcha](https://github.com/Alekseon/magento2-widget-forms-re-captcha) version 100.2.3 or higher.
 
