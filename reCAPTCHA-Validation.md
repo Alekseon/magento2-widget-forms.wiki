@@ -11,6 +11,7 @@ WidgetForms supports below captcha types:
  - reCAPTCHA v2 ("I am not a robot")
  - reCAPTCHA v2 Invisible
  - reCAPTCHA v3 Invisible
+ - Cloudflare Turnstile (Require <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile">Alekseon_WidgetFormsCloudflareTurnstile</a> module)
 
 <sup>1</sup> Added in alekseon/widget-forms-re-captcha version 100.1.0
 
@@ -28,5 +29,14 @@ Stores -> Configuration -> Customers -> Customer Configuration -> CAPTCHA</li>
 
 2. Select ReCaptcha type on Form edit page in field "ReCaptcha Type" in "Widget Settings" tab.
 
+## Cloudflare Turnstile
+This module integrates Magento Cloudflare Turnstile (<a href="https://github.com/Pixel-Open/magento-cloudflare-turnstile">https://github.com/Pixel-Open/magento-cloudflare-turnstile</a>) module with <a href="https://github.com/Alekseon/magento2-widget-forms">Widget Forms</a>.
+
+You may install this package via composer:  
+  
+```  
+composer require alekseon/widget-forms-cloudflare-turnstile
+bin/magento setup:upgrade  
+```  
 
 
