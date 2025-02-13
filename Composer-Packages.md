@@ -258,7 +258,7 @@ Optional extention for Hyvä Compatibility
   <a href="https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile">https://github.com/Alekseon/magento2-widget-forms-cloudflare-turnstile</a>
 </p>
 <p>
-Cloudflare Turnstile
+Cloudflare Turnstile form validation
 <br>
 <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/reCAPTCHA-Validation">Read More</a>
 </p>
