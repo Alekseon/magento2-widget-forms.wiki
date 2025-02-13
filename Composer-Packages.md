@@ -7,9 +7,9 @@ graph TD;
     CustomFormsEmailNotification:::addonModule-->CustomFormsBuilder;
     CustomFormsFrontend:::baseModule-->WidgetForms;
     CustomFormsStatistics:::addonModule-->CustomFormsBuilder;
-    WidgetFormsReCaptcha:::addonModule-->WidgetForms:::baseModule;
-    WidgetFormsCloudflareTurnstile-->WidgetFormsReCaptcha:::baseModule;
     HyväCompatModule-->WidgetForms;
+    WidgetFormsCloudflareTurnstile-->WidgetFormsReCaptcha:::baseModule;
+    WidgetFormsReCaptcha:::addonModule-->WidgetForms:::baseModule;
     classDef baseModule fill:#9f6;
     classDef addonModule fill:#69f;
 ```
