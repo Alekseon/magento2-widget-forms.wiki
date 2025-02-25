@@ -234,9 +234,9 @@ Optional extention for Hyvä Compatibility
 
 ## [OPTIONAL] Widget Forms Cloudflare Turnstile
 <p>
-    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/v/stable"
+    <img src="https://poser.pugx.org/alekseon/widget-forms-cloudflare-turnstile/v/stable"
          alt="Latest Stable Version">
-    <img src="https://poser.pugx.org/alekseon/magento2-widget-forms-cloudflare-turnstile/downloads"
+    <img src="https://poser.pugx.org/alekseon/widget-forms-cloudflare-turnstile/downloads"
          alt="Total Downloads">
      <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
      <img alt="GitHub forks" src="https://img.shields.io/github/forks/alekseon/magento2-widget-forms-cloudflare-turnstile?style=flat">
