@@ -38,13 +38,13 @@ Optionally You can use below params:
 By Form ID
 
 ````
-echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
+echo $block->getLayout()->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
            ->setFormId(1)
            ->toHtml();
 ````
 or by Form code
 ````
-echo $block->_layout->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
+echo $block->getLayout()->createBlock('Alekseon\WidgetForms\Block\WidgetForm')
            ->setFormIdentifier('my_form_code')
            ->toHtml();
 ````
