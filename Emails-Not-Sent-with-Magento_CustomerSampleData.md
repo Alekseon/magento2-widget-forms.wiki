@@ -2,9 +2,8 @@ Emails Not Sent When Area Code Is Emulated (Due to Magento_CustomerSampleData)
 
 Magento’s Magento_CustomerSampleData module includes a plugin that intercepts all email sending via \Magento\Framework\Mail\TransportInterface::sendMessage(). Specifically, the plugin is defined as:
 
-`
-public function aroundSendMessage(
-    \Magento\Framework\Mail\TransportInterface $subject,
+`public function aroundSendMessage(
+\Magento\Framework\Mail\TransportInterface $subject,
     \Closure $proceed
 ) {
     return $this->appState->isAreaCodeEmulated() ? null : $proceed();
