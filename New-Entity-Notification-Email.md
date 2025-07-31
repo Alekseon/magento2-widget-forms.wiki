@@ -28,3 +28,7 @@ If You select which attriute contains customer email then <strong>Reply-To</stro
 <table><tr><td>
 <img src="https://i.imgur.com/ecxxvBh.png"/>
 </td></tr></table>
+
+## Notice
+
+Email sending is disabled when the Magento_CustomerSampleData module is installed. Read more [here](https://github.com/Alekseon/magento2-widget-forms/wiki/Emails-Not-Sent-with-Magento_CustomerSampleData).
