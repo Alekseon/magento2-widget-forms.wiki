@@ -15,8 +15,11 @@ This means that if you're using `\Magento\Framework\App\State::emulateAreaCode()
 ### Impact on Alekseon_CustomFormsEmailNotification
 Our module, Alekseon_CustomFormsEmailNotification, emulates the frontend area in order to send transactional emails using Magento's built-in mechanisms.
 
-When Magento_CustomerSampleData is detected, our module will display a warning in the Magento Admin panel similar to the one shown below:
+When Magento_CustomerSampleData is detected, our module will display a warning in the Magento Admin panel:
 
+<p align="center">
+<img src="https://i.imgur.com/dogkpyP.png"/>
+</p>
 
 ### Solution
 To ensure email delivery works correctly with Alekseon_CustomFormsEmailNotification, you have two options:
