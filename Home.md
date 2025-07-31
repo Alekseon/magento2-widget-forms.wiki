@@ -1,4 +1,5 @@
-<h1 align="center">  
+
+<h1 align="center">
 <br/>
   <a href="http://alekseon.com/">
      <img src="https://i.imgur.com/b2oclHA.png" alt="Magento 2 Widget Form" width="400">  
@@ -61,6 +62,18 @@ The Magento platform provides only one form, the contact form on the “Contact 
 <li>"Thank You" email with Your own template for customer</li>
 <li>and more...
 </ul>
+
+<h2 align="center">Videos</h2>
+
+<div align="center">
+<a href="https://www.youtube.com/watch?v=V6P5MBqiUJo">
+  <img src="https://img.youtube.com/vi/V6P5MBqiUJo/0.jpg" alt="How to modify contact us form in Magento Open Source">
+</a>
+
+<a href="https://www.youtube.com/watch?v=0JoRBGZZMK4">
+  <img src="https://img.youtube.com/vi/0JoRBGZZMK4/0.jpg" alt="How to modify contact us form in Magento Open Source">
+</a>
+</div>
 
 <h2 align="center">Demo</h2>  
 
