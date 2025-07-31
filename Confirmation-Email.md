@@ -31,3 +31,6 @@ You can find more informations about Mageto Email Templates here: <a href="https
 
 After You have created custom template, you can us <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Template-Variables">Template Variables</a> to use form values in email content.
 
+## Notice
+
+Email sending is disabled when the Magento_CustomerSampleData module is installed. Read more [here](https://github.com/Alekseon/magento2-widget-forms/wiki/Emails-Not-Sent-with-Magento_CustomerSampleData).
