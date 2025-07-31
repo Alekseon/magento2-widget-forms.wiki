@@ -7,6 +7,7 @@
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Composer-Packages">Composer Packages</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Installation-&-Updates">Installation & Updates</a><br>
     <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Videos">Videos</a><br>
+    <a href="https://github.com/Alekseon/magento2-widget-forms/wiki/Videos" target="_blank">Demo</a><br>
 </p>
 <h3 align="center">Examples of usage</h3>
 <p align="center">
