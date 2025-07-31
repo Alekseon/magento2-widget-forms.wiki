@@ -1,0 +1,1 @@
+Email sending is disabled when the Magento_CustomerSampleData module is installed.
