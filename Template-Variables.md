@@ -1,9 +1,9 @@
 Template variables can be used to display form values in email templates or on success message.
 
 Available variables:
-- <strong>Form title</strong>
-- <strong>Field label</strong>
-- <strong>Field value</strong>
+- <strong>formTitle</strong>
+- <strong>fieldLabel</strong>
+- <strong>fieldValue</strong>
 
 (Package <a href="https://github.com/Alekseon/magento2-custom-forms-frontend">magento2-custom-forms-frontend</a> is required)
 <br>
