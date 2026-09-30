@@ -10,7 +10,10 @@
   <a href="https://packagist.org/packages/alekseon/widget-forms/stats">
     <img src="https://poser.pugx.org/alekseon/widget-forms/downloads"
          alt="Total Downloads">
-  </a>
+  </a><a href="https://package-maven.com/alekseon/widget-forms">
+    <img src="https://package-maven.com/badge/alekseon/widget-forms"
+         alt="Magento Package Maven Badge" />
+</a>
 </h1>  
 
   
